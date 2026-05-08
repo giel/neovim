@@ -9,10 +9,10 @@ return {
     vim.o.timeout = true
     vim.o.timeoutlen = 300
     require("which-key").setup({
-      -- your configuration comes here
-      -- or leave it empty to use the default settings
-      -- refer to the configuration section below
-
+      ---preset:| "classic" | "modern" | "helix"
+      -- preset = "classic",
+      -- preset = "modern",
+      preset = "helix",
       win = {
         -- don't allow the popup to overlap with the cursor
         no_overlap = true,
@@ -24,6 +24,7 @@ return {
         padding = { 0, 0 }, -- extra window padding [top/bottom, right/left]
         title = true,
         title_pos = "left",
+        -- title_pos = "center",
         zindex = 1000,
         -- Additional vim.wo and vim.bo options
         bo = {},

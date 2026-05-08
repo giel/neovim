@@ -67,11 +67,6 @@ map("i", "<A-k>", "<esc><cmd>m .-2<cr>==gi", { desc = "Move up" })
 map("v", "<A-j>", ":m '>+1<cr>gv=gv", { desc = "Move down" })
 map("v", "<A-k>", ":m '<-2<cr>gv=gv", { desc = "Move up" })
 
--- Oil keybindings
--- Open parent directory in current window
--- map("n", "-", "<cmd>Oil<cr>", { desc = "Oil: Open parent dir" })
--- Open parent directory in floating window
--- map("n", "<space>-", require("oil").toggle_float, { desc = "Oil: Open parent dir floating" })
 
 -- Better indenting
 map("v", "<", "<gv", { desc = "Move to left" })
@@ -111,7 +106,6 @@ if status_ok then
   wk.add({
     -- { "<leader>,", ":bprevious<CR>", desc = "previous buffer" },
     -- { "<leader>.", ":bnext<CR>", desc = "next buffer" },
-    { "<leader>/", ":CommentToggle<CR>", desc = "toggle comment" },
     -- { "<leader><", ":bfirst<CR>", desc = "go to first buffer" },
     -- { "<leader>>", ":blast<CR>", desc = "go to last buffer" },
     { "<leader>?", ":Cheatsheet<CR>", desc = "Cheat Sheet" },

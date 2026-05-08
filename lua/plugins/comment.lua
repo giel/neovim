@@ -26,6 +26,14 @@ return {
       hook = nil,
     })
   end,
+
+  keys = {
+    { "<leader>/",
+      ":CommentToggle<CR>",
+      desc = "toggle comment" ,
+      mode = "n",
+    },
+  }
 }
 
 -- Either use the command CommentToggle, e.g.:

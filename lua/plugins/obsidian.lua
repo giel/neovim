@@ -43,6 +43,7 @@ Plugin.ft = "markdown"
 --   "BufNewFile path/to/my-vault/**.md",
 -- },
 Plugin.dependencies = "nvim-lua/plenary.nvim"
+
 Plugin.opts = {
   ui = {
     -- disable UI features, as they require conceallevel 1, which can be annoying for json files.
@@ -109,4 +110,12 @@ Plugin.opts = {
   },
 }
 
+-- lijkt nog niet te werken
+-- Plugin.keys = {
+--     { "<leader>on", ":ObsidianNew<CR>", desc = "Obsidion: New document" },
+--     { "<leader>oo", ":ObsidianOpen<CR>", desc = "Obsidion: Open buffer" },
+--     { "<leader>ow", ":ObsidianWorkspace<CR>", desc = "Obsidion: workspace" },
+-- }
+
 return Plugin
+
