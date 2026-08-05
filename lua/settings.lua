@@ -2,7 +2,7 @@
 vim.opt.backup = false                          -- creates a backup file
 vim.opt.clipboard = "unnamedplus"               -- allows neovim to access the system clipboard
 vim.opt.cmdheight = 0                           -- normal space in the neovim command line for displaying messages
-vim.opt.completeopt = { "menuone","noinsert", "noselect" } -- mostly just for cmp
+vim.opt.completeopt = { "menuone", "noinsert", "noselect" } -- mostly just for cmp
 vim.opt.conceallevel = 0                        -- so that `` is visible in markdown files
 vim.opt.fileencoding = "utf-8"                  -- the encoding written to a file
 vim.opt.hlsearch = true                         -- highlight all matches on previous search pattern
@@ -50,6 +50,10 @@ vim.opt.virtualedit = "block"                   -- allow cursor placement where 
 vim.opt.lazyredraw = true                       -- don't bother updating screen during macro playback
 vim.opt.encoding = "UTF-8"
 vim.opt.listchars = { tab = ">-", trail = ".", eol = "$" }
+
+vim.opt.pumborder = 'rounded'
+
+
 -- stylua: ignore end
 -------------------------------------------------------------------------------
 -- https://github.com/nanotee/nvim-lua-guide#using-meta-accessors
