@@ -11,6 +11,11 @@ return {
     -- calling `setup` is optional for customization
     require("fzf-lua").setup({
 
+      buffers = {
+        -- Keep the current buffer selectable instead of using it as a header.
+        fzf_opts = { ["--header-lines"] = "0" },
+      },
+
       winopts = {
         fullscreen = false, -- start fullscreen?
         height = 0.90, -- window height
