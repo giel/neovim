@@ -2,6 +2,13 @@ local map = vim.keymap.set
 
 map("n", "<Esc>", "<cmd>nohlsearch<CR>")
 
+-- Instead of default ctrl-l that I already used in windows navigation:
+-- undo multicursor selection
+map("n", "<leader>q", function()
+  local namespace = vim.api.nvim_create_namespace("nvim.multicursor")
+  vim.api.nvim_buf_clear_namespace(0, namespace, 0, -1)
+end, { desc = "Clear multicursors" })
+
 -- Delete and paste without replacing the unnamed register.
 map("n", "X", '"_x', { desc = "Delete char, no copy to register" })
 map("s", "<leader>p", [["_d"+p]], { desc = "Replace selection from system clipboard" })
