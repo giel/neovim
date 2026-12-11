@@ -12,8 +12,9 @@ vim.pack.add({
   "https://github.com/catgoose/nvim-colorizer.lua",
   -- Show Git changes in the sign column.
   "https://github.com/lewis6991/gitsigns.nvim",
-  -- Disable expensive features when opening large files.
-  "https://github.com/LunarVim/bigfile.nvim",
+  -- Disable expensive features for large files, long lines, and macros.
+  -- "https://github.com/LunarVim/bigfile.nvim",
+  "https://github.com/pteroctopus/faster.nvim",
   -- optional for icon support
   "https://github.com/nvim-tree/nvim-web-devicons",
   -- cheatsheet for keys
@@ -37,7 +38,8 @@ vim.pack.add({
 vim.cmd.colorscheme("onedarker-giel")
 require("colorizer-config")
 require("gitsigns-config")
-require("bigfile").setup()
+-- require("bigfile").setup()
+require("faster").setup()
 require("nvim-web-devicons").setup()
 require("which-key-config")
 require("lualine-config")

@@ -1,13 +1,14 @@
-# nvim 
+# nvim
 
-A new approach to my neovim config only using a minimal amount of plugins. Also start using the new neovim's own package commands
+My Neovim config lives in `~/.config/nvim` and uses Neovim's built-in `vim.pack` plugin manager.
+It is a new start trying to be as minimal as possible.
 
 ## External dependencies
 
 Install these tools separately and make sure Neovim can find them on
 your `PATH`:
 
-- **Neovim 0.12** and **Git** for the configuration and the native
+- **Neovim >= 0.12** and **Git** for the configuration and the native
   `vim.pack` plugin manager.
 - **`fzf`** for the pickers, **`rg`** (ripgrep) for live grep, and
   optionally **`fd`** for file discovery.
@@ -59,7 +60,7 @@ Restart Neovim and run `:checkhealth vim.provider` to verify the provider.
 
 ## Updating packages
 
-Open the minimal config with `NVIM_APPNAME=nvim-Minimal nvim`.
+Start Neovim with `nvim`.
 
 To update just the colorscheme after pushing your changes to GitHub, run:
 
@@ -74,7 +75,7 @@ To update all packages, run:
 ```
 
 Review the changes in the confirmation buffer. Run `:write` to apply them,
-then restart nvim-Minimal to load the updated packages.
+then restart Neovim to load the updated packages.
 
 ## LSPs
 
@@ -105,7 +106,7 @@ vim.lsp.config("terraformls", {
 vim.lsp.enable("terraformls")
 ```
 
-Restart nvim-Minimal, let Mason finish installing the server, and reopen a
+Restart `nvim`, let Mason finish installing the server, and reopen a
 matching file. Run `:set filetype?` to check the filetype and
 `:checkhealth vim.lsp` to confirm that the server attached.
 
@@ -115,7 +116,7 @@ matching file. Run `:set filetype?` to check the filetype and
 2. Find the desired version in `:Mason` and update its pin in
    `mason_versions` in [`init.lua`](init.lua). Keep the `v` prefix if
    the version includes it.
-3. Restart nvim-Minimal and wait for Mason to install the pinned version.
+3. Restart Neovim and wait for Mason to install the pinned version.
    The `u` and `U` shortcuts in Mason can update tools directly, but the
    startup check restores the configured versions of pinned servers.
 

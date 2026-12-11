@@ -31,7 +31,7 @@ vim.opt.cursorline = true                       -- highlight the current line
 -- vim.opt.guicursor= 'n-v-c:ver5,i-ci:hor20-Cursor/lCursor'
 
 vim.opt.number = true                           -- set numbered lines
-vim.opt.relativenumber = true                   -- set relative numbered lines
+vim.opt.relativenumber = false                  -- set relative numbered lines
 vim.opt.showcmd = false
 vim.opt.ruler = false
 vim.opt.numberwidth = 4                         -- set number column width to 2 {default 4}
