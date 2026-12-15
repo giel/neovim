@@ -42,7 +42,7 @@ vim.opt.linebreak = true                        -- do nice line breaks
 vim.opt.scrolloff = 8                           -- start scrolling 8 lines from bottom or top
 vim.opt.sidescrolloff = 8
 vim.opt.guifont = "monospace:h17"               -- the font used in graphical neovim applications
-vim.opt.fillchars.eob = " "
+-- vim.opt.fillchars:append({ eob = " " })      -- help 'fillchars'
 vim.opt.shortmess:append("c")                   -- don't show redundant messages from ins-completion-menu
 vim.opt.whichwrap:append("<,>,[,],h,l")         -- move to next line with theses keys
 vim.opt.iskeyword:append("-")                   -- Treat dash separated words as a word text object"
