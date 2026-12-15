@@ -1,5 +1,5 @@
 require("colorizer").setup({
-  filetypes = { "*" },  -- filetypes to highlight, "*" for all
+  filetypes = { "*", "!neo-tree" }, -- "*" for all, "!ft" to exclude
   buftypes = {},        -- buftypes to highlight
   user_commands = true, -- enable user commands (ColorizerToggle, etc.)
   lazy_load = false,    -- lazily schedule buffer highlighting
