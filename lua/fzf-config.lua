@@ -20,6 +20,7 @@ require("fzf-lua").setup({
   },
 })
 
+-- https://github.com/ibhagwan/fzf-lua#commands
 local map = vim.keymap.set
 map("n", "<leader>bg", "<cmd>FzfLua git_files<CR>", { desc = "Browse git files" })
 map("n", "<leader>bh", "<cmd>FzfLua helptags<CR>", { desc = "Help tags" })
@@ -27,7 +28,8 @@ map("n", "<leader>bm", "<cmd>FzfLua manpages<CR>", { desc = "Man pages" })
 map("n", "<leader>fb", "<cmd>FzfLua buffers<CR>", { desc = "Buffers" })
 map("n", "<leader>ff", "<cmd>FzfLua files<CR>", { desc = "Find file" })
 map("n", "<leader>fg", "<cmd>FzfLua live_grep<CR>", { desc = "Live grep" })
-map("n", "<leader>fw", "<cmd>FzfLua grep_cWORD<CR>", { desc = "Grep word under cursor" })
+map("n", "<leader>fW", "<cmd>FzfLua grep_cWORD<CR>", { desc = "Grep WORD under cursor" })
+map("n", "<leader>fw", "<cmd>FzfLua grep_cword<CR>", { desc = "Grep word under cursor" })
 map("n", "<leader>fr", "<cmd>FzfLua oldfiles<CR>", { desc = "Recent files" })
 map("n", "<leader>fi", "<cmd>FzfLua builtin<CR>", { desc = "Find fzf builtins" })
 map("n", "<leader>lw", "<cmd>FzfLua diagnostics_document<CR>", { desc = "Diagnostics" })
