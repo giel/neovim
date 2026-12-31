@@ -14,6 +14,7 @@ your `PATH`:
   optionally **`fd`** for file discovery.
 - **Node.js and npm** for Mason's Bash, HTML, CSS, TypeScript, and Python
   language servers. 
+- **Yarn** to build `markdown-preview.nvim`.
 - **Go** is needed to install `gopls`.
 - **`curl` or `wget`**, plus **`tar`**, **`gzip`**, and **`unzip`**,
   for Mason to download and unpack tools.

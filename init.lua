@@ -5,6 +5,19 @@ require("_keymappings")
 -- only to test colorscheme (but then also comment actual pack.add line to github)
 -- vim.opt.runtimepath:prepend("/Users/giels/git/onedarker-giel.nvim")
 
+-- must be registered before vim.pack.add to catch the first install
+vim.api.nvim_create_autocmd("PackChanged", {
+  callback = function(args)
+    local name, kind = args.data.spec.name, args.data.kind
+    if name == "markdown-preview.nvim" and (kind == "install" or kind == "update") then
+      local result = vim.system({ "yarn", "install", "--frozen-lockfile" }, { cwd = args.data.path .. "/app" }):wait()
+      if result.code ~= 0 then
+        vim.notify("markdown-preview build failed:\n" .. result.stderr, vim.log.levels.ERROR)
+      end
+    end
+  end,
+})
+
 vim.pack.add({
   -- onedarker-giel colorscheme
   "https://github.com/giel/onedarker-giel.nvim",
@@ -31,6 +44,8 @@ vim.pack.add({
   "https://github.com/nvim-lua/plenary.nvim",
   "https://github.com/MunifTanjim/nui.nvim",
   { src = "https://github.com/nvim-neo-tree/neo-tree.nvim", version = "v3.x" },
+  -- Live markdown preview in the browser.
+  "https://github.com/iamcco/markdown-preview.nvim",
   -- Manage external editor tooling such as LSP servers, linters, and formatters.
   "https://github.com/mason-org/mason.nvim",
 }, { confirm = false })
@@ -48,6 +63,7 @@ require("project-config")
 require("align-config")
 require("oil-config")
 require("neo-tree-config")
+require("markdown-preview-config")
 
 -----------------------------------------------------------------------------------
 -- LSP stuff START
